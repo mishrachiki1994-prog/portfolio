@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiki Mishra | Senior Product Manager</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            bg: '#f8fafc',
+                            card: '#ffffff',
+                            textPrimary: '#0f172a',
+                            textMuted: '#475569',
+                            accent: '#3b82f6',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(15px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .clean-panel {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease-in-out;
+        }
+        .clean-panel:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+        }
+        
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f8fafc; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-brand-border transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-brand-textPrimary">Chiki Mishra.</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-brand-textMuted">
+                <a href="#about" class="hover:text-brand-textPrimary transition-colors">Overview</a>
+                <a href="#impact" class="hover:text-brand-textPrimary transition-colors">Metrics</a>
+                <a href="#case-studies" class="hover:text-brand-textPrimary transition-colors">Case Studies</a>
+                <a href="#experience" class="hover:text-brand-textPrimary transition-colors">Experience</a>
+            </div>
+            <a href="mailto:mishra.chiki1994@gmail.com" class="px-5 py-2 bg-brand-textPrimary text-white rounded-md text-sm font-medium hover:bg-black transition-colors shadow-sm">
+                Contact
+            </a>
+        </div>
+    </nav>
+
+    <section id="about" class="pt-40 pb-20 px-6 min-h-[85vh] flex flex-col justify-center relative overflow-hidden">
+        <div class="max-w-6xl mx-auto w-full relative z-10 animate-fade-in-up">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-md border border-slate-200 bg-slate-50 text-brand-textMuted text-xs font-semibold uppercase tracking-wider mb-8">
+                <span>Senior Product Manager</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6 text-brand-textPrimary tracking-tight">
+                Architecting global digital platforms <br class="hidden md:block" />
+                driven by AI & data strategy.
+            </h1>
+            
+            <p class="text-lg md:text-xl text-brand-textMuted max-w-3xl mb-10 leading-relaxed">
+                I translate complex machine learning models and data ecosystems into seamless, high-converting digital products. Currently focused on transaction funnel optimization, enterprise LLM integrations, and 0→1 platform development for tier-1 global markets.
+            </p>
+            
+            <div class="flex flex-wrap gap-4">
+                <a href="#case-studies" class="px-7 py-3 bg-brand-textPrimary text-white rounded-md font-medium hover:bg-black transition-colors shadow-sm flex items-center gap-2">
+                    View Case Studies <i class="fa-solid fa-arrow-down text-sm"></i>
+                </a>
+                <a href="https://linkedin.com/in/chikimishra" target="_blank" class="px-7 py-3 bg-white border border-brand-border text-brand-textPrimary rounded-md font-medium hover:bg-slate-50 transition-colors flex items-center gap-2">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact" class="py-16 border-y border-brand-border bg-white">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
+            <div class="p-4">
+                <h3 class="text-4xl md:text-5xl font-bold text-brand-textPrimary mb-3">$3.6M+</h3>
+                <p class="text-sm text-slate-500 uppercase tracking-wider font-semibold">Annual Revenue Impact</p>
+                <p class="text-xs text-slate-400 mt-2">Generated by launching a 0→1 dynamic rules engine</p>
+            </div>
+            <div class="p-4">
+                <h3 class="text-4xl md:text-5xl font-bold text-brand-textPrimary mb-3">8%</h3>
+                <p class="text-sm text-slate-500 uppercase tracking-wider font-semibold">Conversion Uplift</p>
+                <p class="text-xs text-slate-400 mt-2">Boosted globally by deploying predictive ML models</p>
+            </div>
+            <div class="p-4">
+                <h3 class="text-4xl md:text-5xl font-bold text-brand-textPrimary mb-3">$15K</h3>
+                <p class="text-sm text-slate-500 uppercase tracking-wider font-semibold">Annual Cost Savings</p>
+                <p class="text-xs text-slate-400 mt-2">Saved by architecting an in-house A/B testing tool</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="case-studies" class="py-24 px-6 relative bg-slate-50/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4 text-brand-textPrimary">Strategic Execution</h2>
+            <p class="text-brand-textMuted mb-12 max-w-2xl">Demonstrated impact applying data-backed methodologies across complex technical product challenges.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Case Study 1 -->
+                <div onclick="openModal('modal-1')" class="group cursor-pointer clean-panel rounded-xl p-8 flex flex-col h-full">
+                    <div class="w-10 h-10 rounded bg-slate-100 flex items-center justify-center text-slate-700 mb-6 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">
+                        <i class="fa-solid fa-code-branch"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-brand-textPrimary">0→1 Dynamic Rules Engine</h3>
+                    <p class="text-sm text-brand-textMuted mb-6 flex-grow leading-relaxed">Generated $3.6M+ in annualized revenue by spearheading the development of a complex product configurator, bridging UX with backend logic.</p>
+                    <div class="flex items-center text-slate-500 text-sm font-semibold group-hover:text-blue-600 transition-colors">
+                        View Details <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div onclick="openModal('modal-2')" class="group cursor-pointer clean-panel rounded-xl p-8 flex flex-col h-full">
+                    <div class="w-10 h-10 rounded bg-slate-100 flex items-center justify-center text-slate-700 mb-6 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-brand-textPrimary">ML & LLM Product Strategy</h3>
+                    <p class="text-sm text-brand-textMuted mb-6 flex-grow leading-relaxed">Boosted global conversion by 8% and cut content turnarounds by 70% by architecting ML models and an internal LLM automation platform.</p>
+                    <div class="flex items-center text-slate-500 text-sm font-semibold group-hover:text-blue-600 transition-colors">
+                        View Details <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div onclick="openModal('modal-3')" class="group cursor-pointer clean-panel rounded-xl p-8 flex flex-col h-full">
+                    <div class="w-10 h-10 rounded bg-slate-100 flex items-center justify-center text-slate-700 mb-6 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">
+                        <i class="fa-solid fa-filter-circle-dollar"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-brand-textPrimary">Transaction Funnel CRO</h3>
+                    <p class="text-sm text-brand-textMuted mb-6 flex-grow leading-relaxed">Increased bottom-funnel conversion by 5% by deploying a scalable, rule-based multi-channel incentive framework to overhaul the checkout engine.</p>
+                    <div class="flex items-center text-slate-500 text-sm font-semibold group-hover:text-blue-600 transition-colors">
+                        View Details <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 px-6 relative bg-white border-t border-brand-border">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-16 text-center text-brand-textPrimary">Professional Experience</h2>
+            
+            <div class="space-y-10 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-[1px] before:bg-slate-200">
+                
+                <!-- Job 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fa-solid fa-briefcase text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] clean-panel p-8 rounded-xl">
+                        <div class="flex flex-col mb-4 pb-4 border-b border-slate-100">
+                            <span class="text-brand-textPrimary font-bold text-lg">Senior Product Manager</span>
+                            <span class="text-sm text-brand-textMuted">Angara (Tech & Digital) | Feb 2023 - Present</span>
+                        </div>
+                        <ul class="text-sm text-brand-textMuted space-y-3 list-none">
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Reduced annual operational costs by $15,000 and accelerated deployments by architecting an in-house A/B testing framework.</li>
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Generated $3.6M+ in annualized incremental revenue by spearheading the 0→1 development of a complex dynamic rules engine.</li>
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Boosted global platform conversion by 8% by architecting an ML-driven personalization roadmap.</li>
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Improved global customer retention by 4% within 6 months by formulating robust A/B testing frameworks utilizing Adobe Analytics, Adobe Test & Target, and GA4.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 bg-slate-50 text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fa-solid fa-globe text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] clean-panel p-8 rounded-xl opacity-90 hover:opacity-100">
+                        <div class="flex flex-col mb-4 pb-4 border-b border-slate-100">
+                            <span class="text-brand-textPrimary font-bold text-lg">Product Manager</span>
+                            <span class="text-sm text-brand-textMuted">ITCAN Tech & Digital | Dec 2021 - Jan 2023</span>
+                        </div>
+                        <ul class="text-sm text-brand-textMuted space-y-3 list-none">
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Orchestrated the 0→1 market entry and digital platform launches for global enterprise clients across the MENA region.</li>
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Achieved 15K app installs in 2 weeks for Code71 by optimizing the initial user onboarding loop.</li>
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Cut data analysis time by 60% by launching an AI-powered SaaS social listening tool with ML spam detection.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 bg-slate-50 text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fa-solid fa-chart-line text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] clean-panel p-8 rounded-xl opacity-90 hover:opacity-100">
+                        <div class="flex flex-col mb-4 pb-4 border-b border-slate-100">
+                            <span class="text-brand-textPrimary font-bold text-lg">Assistant Product Manager</span>
+                            <span class="text-sm text-brand-textMuted">Angara | July 2020 - Dec 2021</span>
+                        </div>
+                        <ul class="text-sm text-brand-textMuted space-y-3 list-none">
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Scaled platform conversion rates across tier-1 international markets (~3x YoY in UK, ~2x YoY in AU) by optimizing localized UX.</li>
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Improved user retention and lowered bounce rates by 25% YoY by executing aggressive UX optimization and A/B testing via Adobe Analytics.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                 <!-- Job 4 -->
+                 <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-200 bg-slate-50 text-slate-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="fa-solid fa-database text-sm"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] clean-panel p-8 rounded-xl opacity-90 hover:opacity-100">
+                        <div class="flex flex-col mb-4 pb-4 border-b border-slate-100">
+                            <span class="text-brand-textPrimary font-bold text-lg">Senior Executive PM</span>
+                            <span class="text-sm text-brand-textMuted">Angara | Jan 2019 - July 2020</span>
+                        </div>
+                        <ul class="text-sm text-brand-textMuted space-y-3 list-none">
+                            <li class="flex items-start"><span class="mr-2 text-slate-300">•</span> Influenced executive product strategy and revenue forecasting by building predictive pricing and behavioral impact models.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-50 border-t border-slate-200 py-16 text-center text-brand-textPrimary">
+        <h2 class="text-2xl font-bold mb-8">Ready to scale your product operations?</h2>
+        <div class="flex justify-center gap-4 mb-10">
+            <a href="mailto:mishra.chiki1994@gmail.com" class="px-7 py-3 bg-brand-textPrimary text-white rounded-md font-medium hover:bg-black transition-colors">
+                Contact via Email
+            </a>
+            <a href="https://linkedin.com/in/chikimishra" target="_blank" class="px-7 py-3 border border-slate-300 bg-white rounded-md font-medium hover:bg-slate-50 transition-colors">
+                <i class="fa-brands fa-linkedin mr-2"></i> LinkedIn
+            </a>
+        </div>
+        <p class="text-xs text-slate-400">© 2026 Chiki Mishra. Product Portfolio.</p>
+    </footer>
+
+    <div id="modal-1" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm" onclick="closeModal('modal-1')"></div>
+        <div class="relative bg-white border border-slate-200 rounded-xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+            <button onclick="closeModal('modal-1')" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 transition-colors">
+                <i class="fa-solid fa-times"></i>
+            </button>
+            <div class="p-10">
+                <div class="inline-block px-3 py-1 rounded bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider mb-5">Revenue Optimization</div>
+                <h2 class="text-2xl font-bold mb-6 text-brand-textPrimary">Building a 0→1 Dynamic Rules Engine</h2>
+                
+                <div class="space-y-6 text-brand-textMuted leading-relaxed">
+                    <p class="text-lg text-slate-700 font-medium pb-4 border-b border-slate-100">
+                        Generated $3.6M+ in annualized incremental revenue by spearheading the 0→1 development of a complex dynamic rules engine and configurator, bridging front-end user experience with backend pricing logic.
+                    </p>
+                    <div>
+                        <h4 class="text-brand-textPrimary font-bold mb-1">Context</h4>
+                        <p class="text-sm">The digital platform required deep, dynamic personalization for high-ticket transactions. Users demanded the ability to customize multifaceted variations dynamically, but the legacy architecture lacked the logic handling capabilities, leading to severe high-intent drop-offs.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-brand-textPrimary font-bold mb-1">Strategic Execution</h4>
+                        <p class="text-sm">Led end-to-end product strategy. Mapped complex keyword, pricing, and API dependencies between the responsive front-end UI and heavy backend inventory engines. Collaborated tightly with engineering squads to ensure seamless, real-time computational updates matched accurate logic across global localized domains.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-2" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm" onclick="closeModal('modal-2')"></div>
+        <div class="relative bg-white border border-slate-200 rounded-xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+            <button onclick="closeModal('modal-2')" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 transition-colors">
+                <i class="fa-solid fa-times"></i>
+            </button>
+            <div class="p-10">
+                <div class="inline-block px-3 py-1 rounded bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider mb-5">AI & Machine Learning</div>
+                <h2 class="text-2xl font-bold mb-6 text-brand-textPrimary">ML Personalization & LLM Automation</h2>
+                
+                <div class="space-y-6 text-brand-textMuted leading-relaxed">
+                     <p class="text-lg text-slate-700 font-medium pb-4 border-b border-slate-100">
+                        Boosted global platform conversion by 8% and accelerated organic reach by conceptualizing a proprietary LLM-powered automation platform, reducing content generation turnaround by 70%.
+                    </p>
+                    <div>
+                        <h4 class="text-brand-textPrimary font-bold mb-1">Context</h4>
+                        <p class="text-sm">As operations scaled globally, manual curation for product discovery was yielding diminishing returns, and generating localized, highly technical SEO content for thousands of SKUs became a massive operational bottleneck limiting market expansion.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-brand-textPrimary font-bold mb-1">Strategic Execution</h4>
+                        <p class="text-sm">Owned the data modeling strategy, defining how user behavioral events interacted with backend attributes to deploy predictive recommendation engines. Concurrently spearheaded the 0→1 build of an internal LLM-powered platform to automate highly accurate terminology and localized text generation at scale.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-3" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm" onclick="closeModal('modal-3')"></div>
+        <div class="relative bg-white border border-slate-200 rounded-xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+            <button onclick="closeModal('modal-3')" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 transition-colors">
+                <i class="fa-solid fa-times"></i>
+            </button>
+            <div class="p-10">
+                <div class="inline-block px-3 py-1 rounded bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider mb-5">Transaction Funnel CRO</div>
+                <h2 class="text-2xl font-bold mb-6 text-brand-textPrimary">Overhauling the Payment & Incentive Engine</h2>
+                
+                <div class="space-y-6 text-brand-textMuted leading-relaxed">
+                    <p class="text-lg text-slate-700 font-medium pb-4 border-b border-slate-100">
+                        Increased bottom-funnel conversion by 5% and significantly reduced transaction drop-offs by deploying a scalable, rule-based multi-channel incentive framework to overhaul the core checkout engine.
+                    </p>
+                    <div>
+                        <h4 class="text-brand-textPrimary font-bold mb-1">Context</h4>
+                        <p class="text-sm">High abandonment rates were plaguing the critical transaction funnel. A rigid, static promotion system was leading to margin dilution on high-intent users, and localized payment gateways were not technically optimized across diverse international markets.</p>
+                    </div>
+                    <div>
+                        <h4 class="text-brand-textPrimary font-bold mb-1">Strategic Execution</h4>
+                        <p class="text-sm">Transitioned the platform from static codes to a highly scalable, rule-based dynamic promotion engine, allowing intelligent discounting based on cart value metrics and user history. Executed rigorous A/B testing via Adobe Test & Target to reduce cognitive friction on localized checkout gateways.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            const modalContent = modal.querySelector('.relative');
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+            
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            const modalContent = modal.querySelector('.relative');
+            
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 300);
+            
+            document.body.style.overflow = 'auto';
+        }
+        
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modals = document.querySelectorAll('[id^="modal-"]');
+                modals.forEach(modal => {
+                    if (!modal.classList.contains('hidden')) {
+                        closeModal(modal.id);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
